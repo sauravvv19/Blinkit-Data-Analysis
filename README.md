@@ -2,6 +2,7 @@
 # 🛒 Blinkit Grocery Sales Data Analysis
 
 Welcome to the Blinkit Data Analysis project! This is a **real-world business intelligence case study** that uses **SQL, Python**, and **Power BI** to uncover valuable insights from Blinkit's grocery sales and outlet data. From sales patterns to customer ratings and outlet efficiency — this project covers it all!
+<img width="1408" height="825" alt="image" src="https://github.com/user-attachments/assets/fa78b452-1913-44a6-81f5-71649d64cf63" />
 
 ---
 
